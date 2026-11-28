@@ -11,7 +11,7 @@ http:
     data: '{"ordenId": 1, "metodo": "PSE"}'
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJGZWxpcGlob0BiYXphYXIuY29tIiwicm9sIjoiQ09NUFJBRE9SIiwiaWF0IjoxNzkzMDY0NjYxLCJleHAiOjE3OTMxNTEwNjF9.XYM-r2zXTnCL7quqWCxCE6YDy592ex7nmr8PukjbMUJXmYlQXVTCawg8mxFvm9jx
+    token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJGZWxpcGlob0BiYXphYXIuY29tbSIsInJvbCI6IkNPTVBSQURPUiIsImlhdCI6MTc5MzMyMjQ1OSwiZXhwIjoxNzkzNDA4ODU5fQ.pPxMgi-bhPeZy0XtcJ6vWELZ9rwqXLYd9-OYbs7qf497btASpOtBCbkvmIMBUFao
 
 runtime:
   variables:
