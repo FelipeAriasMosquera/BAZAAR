@@ -8,6 +8,6 @@ public record RegistroRequest(
         @NotBlank String nombre,
         @Email @NotBlank String email,
         @NotBlank @Size(min = 8, message = "La contraseña debe tener al menos 8 caracteres") String password,
-        @NotBlank String telefono
+        String telefono
 ) {
 }

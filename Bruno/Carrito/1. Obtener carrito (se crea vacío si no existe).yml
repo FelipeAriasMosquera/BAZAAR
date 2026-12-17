@@ -8,7 +8,7 @@ http:
   url: "{{baseUrl}}/api/carrito"
   auth:
     type: bearer
-    token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJQZXBlQGJhemFhci5jb21tIiwicm9sIjoiQ09NUFJBRE9SIiwiaWF0IjoxNzkyNTU4NDY3LCJleHAiOjE3OTI2NDQ4Njd9.78A0s9eD72NHsj2TiVr8kdQDVcrv3ZTvDuJk2WsrBi1Xar_qKse1c6py4SY6lffv
+    token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJGZWxpcGlob0BiYXphYXIuY29tbSIsInJvbCI6IkNPTVBSQURPUiIsImlhdCI6MTc5MzMyMjQ1OSwiZXhwIjoxNzkzNDA4ODU5fQ.pPxMgi-bhPeZy0XtcJ6vWELZ9rwqXLYd9-OYbs7qf497btASpOtBCbkvmIMBUFao
 
 runtime:
   variables:
